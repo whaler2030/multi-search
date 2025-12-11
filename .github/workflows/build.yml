@@ -21,10 +21,10 @@ jobs:
         run: pip install pyinstaller
 
       - name: 打包 exe
-        run: pyinstaller --onefile --windowed --name "多搜索引擎工具" multi_search_gui.py
+        run: pyinstaller --onefile --windowed --name "MultiSearch" multi_search_gui.py
 
       - name: 上传 exe
         uses: actions/upload-artifact@v4
         with:
-          name: 多搜索引擎工具-Windows
+          name: MultiSearch-Windows
           path: dist/*.exe
